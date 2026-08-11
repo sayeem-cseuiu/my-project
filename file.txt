@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 From Feature login master 
+=======
+From Feature login branch
+>>>>>>> feature-login
