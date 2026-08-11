@@ -1,1 +1,2 @@
-mergeConflict from master main file
+mergeConflict from conflict branch
+
